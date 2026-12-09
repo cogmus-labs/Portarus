@@ -4,7 +4,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/portarus-logo-dark.svg">
-    <img alt="Portarus" src="assets/readme/portarus-logo-light.svg" height="32">
+    <img alt="Portarus" src="assets/readme/portarus-logo-light.svg" width="190">
   </picture>
 </p>
 <sub>FOR AI AGENTS &amp; AUTOMATIONS</sub>
@@ -15,10 +15,12 @@
 
 ---
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ecosystem-dark.svg">
-  <img alt="Channels: WhatsApp, Instagram, Telegram, plus other webhook sources. AI agent platforms: n8n, Make, Zapier, plus custom workflows." src="assets/readme/ecosystem-light.svg" width="100%">
+  <img alt="Channels: WhatsApp, Instagram, Telegram, plus other webhook sources. AI agent platforms: n8n, Make, Zapier, plus custom workflows." src="assets/readme/ecosystem-light.svg" width="560">
 </picture>
+</p>
 
 ---
 
@@ -28,7 +30,7 @@ Multiple messages. One unified input.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/unification-dark.svg">
-  <img alt="Three messages: Hi; I need help; with my order #1482. Portarus groups them into one input: Hi, I need help with my order #1482." src="assets/readme/unification-light.svg" width="100%">
+  <img alt="Three messages: Hi; I need help; with my order #1482. Portarus groups them into one input: Hi, I need help with my order #1482." src="assets/readme/unification-light.svg" width="560">
 </picture>
 
 ---
@@ -39,7 +41,7 @@ Filter, validate and control incoming traffic.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/protection-dark.svg">
-  <img alt="Portarus forwards a valid request and blocks duplicate, malformed and excess traffic according to configured rules." src="assets/readme/protection-light.svg" width="100%">
+  <img alt="Portarus forwards a valid request and blocks duplicate, malformed and excess traffic according to configured rules." src="assets/readme/protection-light.svg" width="560">
 </picture>
 
 ---
@@ -55,10 +57,12 @@ Filter, validate and control incoming traffic.
 ---
 
 <!-- Claims pending evidence verification; do not publish until cleared. -->
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/benefits-dark.svg">
-  <img alt="1 min — Go live. Zero — Workflow changes. Under 100 ms — Processing latency." src="assets/readme/benefits-light.svg" width="100%">
+  <img alt="1 min — Go live. Zero — Workflow changes. Under 100 ms — Processing latency." src="assets/readme/benefits-light.svg" width="560">
 </picture>
+</p>
 
 ---
 
