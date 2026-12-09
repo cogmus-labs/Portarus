@@ -1,37 +1,68 @@
+<!-- Visual layout locked. See private handoff instructions before publishing. -->
 <div align="center">
 
-# Portarus
-
-**FOR AI AGENTS & AUTOMATIONS**
-
-## We unify.<br>Before your workflow.
-
-Group incoming messages and protect against duplicates, malformed payloads and webhook abuse.
-
-[**Get started**](https://portarus.com/) · [Documentation](https://portarus.com/docs/)
-
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/portarus-logo-dark.svg">
+    <img alt="Portarus" src="assets/readme/portarus-logo-light.svg" height="32">
+  </picture>
+</p>
+<sub>FOR AI AGENTS &amp; AUTOMATIONS</sub>
+<h1>We unify &amp; protect.<br>Before your workflow.</h1>
+<p>Less complexity in your workflows.</p>
+<p><a href="https://portarus.com">Website</a> · <a href="https://portarus.com/docs">Documentation</a> · <a href="https://portarus.com">Get started</a></p>
 </div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/flow-dark.svg">
-  <img src="assets/readme/flow-light.svg" alt="Conceptual example: three WhatsApp messages are grouped by Portarus into one input containing all three messages, then forwarded to an n8n workflow." width="100%">
-</picture>
-
-## Unify. Protect.
-
-- **Unify** — group related messages within configured windows.
-- **Protect** — filter duplicates and apply rate, payload and token-budget controls.
-
-**Less complexity in your workflows.**
-
-## Connect your stack
-
-Create a gateway, configure your source and destination, then test with sample messages. HTTP compatibility depends on your integration and payload mapping.
-
-[Read the docs](https://portarus.com/docs/) · [Explore Portarus](https://portarus.com/)
 
 ---
 
-Public developer repository. The hosted gateway implementation is not included.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ecosystem-dark.svg">
+  <img alt="Channels: WhatsApp, Instagram, Telegram, plus other webhook sources. AI agent platforms: n8n, Make, Zapier, plus custom workflows." src="assets/readme/ecosystem-light.svg" width="100%">
+</picture>
 
-**BEFORE.** · Clarity first. Identity always.
+---
+
+## UNIFICATION
+
+Multiple messages. One unified input.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/unification-dark.svg">
+  <img alt="Three messages: Hi; I need help; with my order #1482. Portarus groups them into one input: Hi, I need help with my order #1482." src="assets/readme/unification-light.svg" width="100%">
+</picture>
+
+---
+
+## PROTECTION
+
+Filter, validate and control incoming traffic.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/protection-dark.svg">
+  <img alt="Portarus forwards a valid request and blocks duplicate, malformed and excess traffic according to configured rules." src="assets/readme/protection-light.svg" width="100%">
+</picture>
+
+---
+
+## IMPLEMENTATION
+
+1. **Connect** your incoming webhook to Portarus.
+2. **Configure** your unification and protection rules.
+3. **Forward** accepted traffic to your destination.
+
+[**Read the quickstart ↗**](https://portarus.com/docs/quickstart/)
+
+---
+
+<!-- Claims pending evidence verification; do not publish until cleared. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/benefits-dark.svg">
+  <img alt="1 min — Go live. Zero — Workflow changes. Under 100 ms — Processing latency." src="assets/readme/benefits-light.svg" width="100%">
+</picture>
+
+---
+
+<div align="center">
+<h2>BEFORE.</h2>
+<p>Clarity first. Identity always.</p>
+</div>
