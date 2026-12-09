@@ -8,36 +8,30 @@
 
 Group incoming messages and protect against duplicates, malformed payloads and webhook abuse.
 
-**[Get started](https://portarus.com/auth/signup)** · [Read docs](https://portarus.com/docs/) · [Website](https://portarus.com/)
+[**Get started**](https://portarus.com/) · [Documentation](https://portarus.com/docs/)
 
 </div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/flow-dark.svg">
-  <img src="assets/readme/flow-light.svg" alt="Three chat messages enter Portarus, where configured unification and protection process input before it reaches your workflow." width="100%">
+  <img src="assets/readme/flow-light.svg" alt="Conceptual example: three WhatsApp messages are grouped by Portarus into one input containing all three messages, then forwarded to an n8n workflow." width="100%">
 </picture>
 
 ## Unify. Protect.
 
-- **Unification** — group related messages within configured windows, before they reach your workflow.
-- **Protection** — filter duplicate content and apply request-rate, payload and token-budget controls.
+- **Unify** — group related messages within configured windows.
+- **Protect** — filter duplicates and apply rate, payload and token-budget controls.
 
-Less complexity in your workflows. [Explore the technical documentation](https://portarus.com/docs/).
+**Less complexity in your workflows.**
 
-## Get started
+## Connect your stack
 
-1. Create a gateway and set your destination webhook.
-2. Configure message identity and the input controls you need.
-3. Connect your source and verify deliveries with test messages.
+Create a gateway, configure your source and destination, then test with sample messages. HTTP compatibility depends on your integration and payload mapping.
 
-[Start building](https://portarus.com/auth/signup) · [Read the docs](https://portarus.com/docs/)
+[Read the docs](https://portarus.com/docs/) · [Explore Portarus](https://portarus.com/)
 
 ---
 
-This is the public developer repository. The hosted gateway implementation is not included here.
-
-<div align="center">
+Public developer repository. The hosted gateway implementation is not included.
 
 **BEFORE.** · Clarity first. Identity always.
-
-</div>
